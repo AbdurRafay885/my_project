@@ -1,1 +1,1 @@
-Hello from the main branch!
+Hello! The merge conflict is resolved.
